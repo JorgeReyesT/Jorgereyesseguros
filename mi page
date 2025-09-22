@@ -1,0 +1,318 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jorge Reyes - Seguros de Salud</title>
+
+  
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                  url('mifoto.jpg') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .services, .about, .contact {
+      background: #f9f9f9;
+      border-radius: 10px;
+      margin-bottom: 40px;
+      padding: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    h2 {
+      color: #0077b6;
+      margin-bottom: 20px;
+    }
+    .services ul {
+      list-style: none;
+      padding: 0;
+    }
+    .services li {
+      background: #e0f7f1;
+      margin: 10px 0;
+      padding: 10px;
+      border-left: 5px solid #2a9d8f;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    input, textarea {
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background: #2a9d8f;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    button:hover {
+      background: #21867a;
+    }
+    .whatsapp {
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    /* Estilos acordeón documentos */
+    .accordion {
+      background-color: #2a9d8f;
+      color: white;
+      cursor: pointer;
+      padding: 12px 20px;
+      width: 100%;
+      border: none;
+      text-align: left;
+      outline: none;
+      font-size: 1rem;
+      border-radius: 5px;
+      margin-bottom: 5px;
+    }
+    .accordion:hover { background-color: #21867a; }
+    .panel {
+      padding: 0 15px;
+      display: none;
+      background-color: #f1f1f1;
+      overflow: hidden;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+    .panel ul { list-style: none; padding-left: 0; }
+    .panel li { margin: 10px 0; }
+    .panel a { text-decoration: none; color: #0077b6; font-weight: bold; }
+    .panel a:hover { text-decoration: underline; }
+
+    /* Estilos acordeón FAQ */
+    .faq-container {
+      max-width: 1000px;
+      margin: auto;
+    }
+    .faq-container button.faq-question {
+      background-color: #0077b6;
+      color: white;
+      cursor: pointer;
+      padding: 12px 20px;
+      width: 100%;
+      border: none;
+      text-align: left;
+      outline: none;
+      font-size: 1rem;
+      border-radius: 5px;
+      margin-bottom: 5px;
+    }
+    .faq-container button.faq-question:hover {
+      background-color: #005f8a;
+    }
+    .faq-container .faq-answer {
+      padding: 0 15px;
+      display: none;
+      background-color: #f1f1f1;
+      overflow: hidden;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+    .faq-container .faq-answer p {
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Jorge Reyes</h1>
+    <p>Agente de Seguros de Salud y Vida</p>
+    <a href="https://wa.me/13865159613" target="_blank" class="whatsapp">📲 Contáctame por WhatsApp</a>
+  </header>
+
+  <!-- Servicios -->
+  <section id="servicios" class="services">
+    <h2>Servicios</h2>
+    <ul>
+      <li>Seguros de Salud Individuales</li>
+      <li>Planes Familiares</li>
+      <li>Seguros de Vida</li>
+      <li>Asesoría Personalizada</li>
+      <li>Seguro Dental</li>
+      <li>Seguro de Auto</li>
+    </ul>
+  </section>
+
+  <!-- Sobre mí -->
+  <section id="sobre-mi" class="about">
+    <h2>Sobre mí</h2>
+    <p>Soy Jorge Reyes, agente de seguros con experiencia ayudando a familias a proteger lo más importante: su salud y tu bienestar. Mi misión es brindarte tranquilidad con planes que se adapten a tus necesidades y presupuesto.</p>
+    <a href="https://wa.me/13865159613?text=Hola%20Jorge,%20quiero%20cotizar%20un%20seguro%20hoy" target="_blank" class="cta-btn">
+      💬 Cotiza tu seguro hoy
+    </a>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq">
+    <h2>Preguntas Frecuentes</h2>
+    <div class="faq-container">
+
+      <button class="faq-question">¿Necesito examen médico para obtener un seguro?</button>
+      <div class="faq-answer"><p>No siempre. Muchos planes se aprueban sin exámenes médicos.</p></div>
+
+      <button class="faq-question">¿Cuánto tiempo tarda en activarse la póliza?</button>
+      <div class="faq-answer"><p>Generalmente, la póliza se activa en 24–48 horas después de completar la contratación. Y en los seguros de salud siempre se van a activar los días 1ro de cada mes.</p></div>
+
+      <button class="faq-question">¿Puedo cambiar los beneficiarios después de contratar?</button>
+      <div class="faq-answer"><p>Sí, puedes actualizar los beneficiarios en cualquier momento contactando a nuestro soporte.</p></div>
+
+      <button class="faq-question">¿Qué cobertura ofrece el seguro de accidentes?</button>
+      <div class="faq-answer"><p>Cubre gastos médicos, hospitalización y compensación por incapacidad según el plan contratado.</p></div>
+
+      <button class="faq-question">¿Puedo pagar mi seguro en cuotas?</button>
+      <div class="faq-answer"><p>Sí, ofrecemos planes de pago mensual, trimestral o anual según tu preferencia.</p></div>
+
+      <button class="faq-question">¿Qué hago si necesito asistencia médica de emergencia?</button>
+      <div class="faq-answer"><p>Comunícate de inmediato con nuestro número de emergencia o acude al hospital más cercano. La cobertura se activará automáticamente.</p></div>
+
+      <button class="faq-question">¿Puedo cancelar mi seguro y recibir un reembolso?</button>
+      <div class="faq-answer"><p>Sí, dependiendo de los términos de tu póliza, puedes cancelar y recibir un reembolso proporcional.</p></div>
+
+      <button class="faq-question">¿Hay cobertura internacional?</button>
+      <div class="faq-answer"><p>Algunos planes incluyen cobertura internacional. Verifica los detalles en tu contrato antes de viajar.</p></div>
+
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="contact">
+    <h2>Contacto</h2>
+    <form id="contact-form" action="https://formsubmit.co/jorgetere18@yahoo.com" method="POST">
+      <input type="text" name="name" placeholder="Tu nombre" required>
+      <input type="email" name="email" placeholder="Tu correo" required>
+      <textarea name="message" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+      <div id="success-message" style="display:none;">¡Gracias! Tu mensaje fue enviado correctamente.</div>
+    </form>
+    <a href="https://wa.me/13865159613" target="_blank" class="whatsapp">💬 Escríbeme por WhatsApp</a>
+  </section>
+
+  <!-- Documentos -->
+  <section id="documentos" class="services">
+    <h2>Documentos Importantes</h2>
+
+    <button class="accordion">Accidentes</button>
+    <div class="panel">
+      <ul>
+        <li><a href="documentos/ACCIDENTCHOICE.pdf" target="_blank">ACCIDENT CHOICE</a></li>
+        <li><a href="documentos/tratamientodeaccidentes.pdf" target="_blank">Tratamiento de Accidentes</a></li>
+      </ul>
+    </div>
+
+    <button class="accordion">Hospital / Indemnidad</button>
+    <div class="panel">
+      <ul>
+        <li><a href="documentos/BROCHUREHOSPITALINDEMNITY.pdf" target="_blank">Brochure Hospital Indemnity</a></li>
+        <li><a href="documentos/IndemnizaciónhospitalariaFL.pdf" target="_blank">Indemnización Hospitalaria FL</a></li>
+      </ul>
+    </div>
+
+    <button class="accordion">Cáncer</button>
+    <div class="panel">
+      <ul>
+        <li><a href="documentos/tratamientodecancer.pdf" target="_blank">Tratamiento de Cáncer</a></li>
+        <li><a href="documentos/cancerataquealcorazonyderramecerebral.pdf" target="_blank">Cáncer / Ataque al Corazón y Derrame Cerebral</a></li>
+      </ul>
+    </div>
+
+    <button class="accordion">Dental</button>
+    <div class="panel">
+      <ul>
+        <li><a href="documentos/DENTALNUEVO.pdf" target="_blank">Dental Nuevo</a></li>
+        <li><a href="documentos/Dentalvisiónyaudición.pdf" target="_blank">Dental Visión y Audición</a></li>
+      </ul>
+    </div>
+
+    <button class="accordion">Documentos Permitidos</button>
+    <div class="panel">
+      <ul>
+        <li><a href="documentos/DOCUMENTOSPERMITIDOS.pdf" target="_blank">Documentos Permitidos</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Scripts -->
+  <script>
+    // Formulario contacto: mostrar mensaje y reset
+    const form = document.getElementById('contact-form');
+    const successMessage = document.getElementById('success-message');
+    form.addEventListener('submit', function(event) {
+      setTimeout(() => {
+        successMessage.style.display = 'block';
+        form.reset();
+      }, 500);
+    });
+
+    // Acordeón documentos
+    const acc = document.getElementsByClassName("accordion");
+    for (let i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        const panel = this.nextElementSibling;
+        panel.style.display = (panel.style.display === "block") ? "none" : "block";
+      });
+    }
+
+    // Acordeón FAQ
+    const faqAcc = document.getElementsByClassName("faq-question");
+    for (let i = 0; i < faqAcc.length; i++) {
+      faqAcc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        const answer = this.nextElementSibling;
+        answer.style.display = (answer.style.display === "block") ? "none" : "block";
+      });
+    }
+  </script>
+
+  <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/68ca009c656c451921495552/1j5prejh3';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+
+</body>
+</html>
